@@ -1,0 +1,30 @@
+text,true_label,predicted_label
+اضبط المنطقة الزمنية,set_timezone,set_timezone
+ما الخيارات المتاحة؟,unknown,unknown
+كم درجة الحرارة اليوم,weather_inquiry,weather_inquiry
+صديقي,unknown,unknown
+وداع,farewell,unknown
+مرحبا,greeting,greeting
+حدث حزم النظام,unknown,unknown
+1 * 1,unknown,unknown
+weather,unknown,unknown
+ما اسمك؟,name_inquiry,name_inquiry
+وقت التشغيل (uptime),unknown,unknown
+السلام,greeting,unknown
+مرحبا,greeting,greeting
+اضحكني,joke_request,joke_request
+كيف حالك,how_are_you,how_are_you
+حالة http (200/500),calculation,unknown
+بكرة في مطر؟,unknown,weather_inquiry
+7 * 7,unknown,unknown
+احذف حزمة package_name,unknown,unknown
+الطقس,weather_inquiry,weather_inquiry
+3 * 3,calculation,unknown
+الوقت,time_inquiry,time_inquiry
+7 * 7,unknown,unknown
+الوقت,time_inquiry,time_inquiry
+مرحبا,greeting,greeting
+7 * 7,calculation,unknown
+اضبط المنطقة الزمنية,unknown,set_timezone
+الذاكرة المتبقية كم؟,unknown,time_inquiry
+اضحكني,joke_request,joke_request

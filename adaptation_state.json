@@ -1,0 +1,995 @@
+{
+  "verbosity": 3,
+  "proactiveness": false,
+  "emoji_prob": 0.233,
+  "history": [
+    {
+      "ts": "2025-08-18T21:49:27.372591",
+      "feedback": "لا"
+    },
+    {
+      "ts": "2025-08-18T21:50:12.377060",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-18T21:51:58.635615",
+      "feedback": "حلل المشروع"
+    },
+    {
+      "ts": "2025-08-18T21:52:43.337409",
+      "feedback": "لا"
+    },
+    {
+      "ts": "2025-08-18T21:53:34.578518",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-18T21:54:53.795133",
+      "feedback": "لا"
+    },
+    {
+      "ts": "2025-08-18T21:55:10.378162",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-18T21:55:23.930170",
+      "feedback": "لا"
+    },
+    {
+      "ts": "2025-08-18T21:55:37.123809",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-18T21:57:36.045413",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-19T01:03:28.236736",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-19T01:20:26.506032",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-19T01:20:47.762280",
+      "feedback": "نعم"
+    },
+    {
+      "ts": "2025-08-19T01:21:23.077484",
+      "feedback": "اضحكني"
+    },
+    {
+      "ts": "2025-08-19T01:32:26.026835",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:32:46.002144",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:35:48.304296",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:36:10.892200",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:36:54.747626",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:45:37.769139",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:46:40.823436",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:47:04.880316",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:47:33.241196",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:51:45.812182",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T01:52:29.011890",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T05:03:00.510011",
+      "feedback": "مساعدة",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T05:03:31.196149",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T05:22:31.720901",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T05:29:26.264185",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T05:29:48.126348",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:41:12.315123",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:41:44.595787",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:42:32.155536",
+      "feedback": "اهلا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:42:41.805466",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:42:55.644963",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T06:43:23.678446",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:33:01.071358",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:36:39.061395",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:37:07.160116",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:37:24.628666",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:37:40.038973",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:38:06.271452",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:38:59.206909",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:39:17.292560",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:39:51.875642",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T08:49:11.565612",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:03:35.812683",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:07:32.620064",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:07:50.580965",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:08:01.471181",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:08:11.251633",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:08:44.452028",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:28:35.393028",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:29:06.656615",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:29:17.768968",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:29:40.594055",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:29:59.313693",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:33:25.574218",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:34:02.438362",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:34:28.522058",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:34:51.751970",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:35:25.887518",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:35:36.839785",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:35:43.005156",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:36:02.687639",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:36:38.549313",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:37:28.161301",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:37:55.599813",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:38:24.155679",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:38:36.696924",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:38:50.406475",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:39:07.231432",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:39:29.949106",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:40:31.276840",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:40:47.400222",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:41:02.377022",
+      "feedback": "ال",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:41:28.441283",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:41:59.480087",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:42:34.295156",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:42:55.288404",
+      "feedback": "ال",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:43:09.289178",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:43:23.197254",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:43:46.534047",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:44:01.373000",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:44:14.767699",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:44:32.111034",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:44:48.094122",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:45:04.861974",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:45:21.431841",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:45:54.056099",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:46:09.055176",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:46:24.297245",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:52:38.166129",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:52:57.481060",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:53:52.886231",
+      "feedback": "date_inquiry",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:54:10.352202",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T09:55:10.158812",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T10:37:53.021387",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:26:30.026763",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:34:59.450350",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:36:28.872774",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:36:49.135311",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:37:07.118499",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:37:27.607037",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:37:54.270381",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:38:22.952177",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:38:53.596331",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:39:51.548021",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:40:29.446872",
+      "feedback": "لا",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:42:51.516733",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:43:20.669142",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:43:32.998171",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:44:07.046353",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:44:27.398020",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:44:43.783714",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:45:10.926916",
+      "feedback": "نعم",
+      "note": null
+    },
+    {
+      "ts": "2025-08-19T12:45:39.478418",
+      "feedback": "نعم",
+      "note": null
+    }
+  ],
+  "interactions": [
+    {
+      "ts": "2025-08-18T21:48:51.525893",
+      "intent": "calculation",
+      "confidence": 0.99,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:49:52.173128",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-18T21:50:06.909611",
+      "intent": "how_are_you",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:50:18.603282",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:50:32.353759",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:52:28.027554",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-18T21:53:26.643013",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:54:12.859955",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-18T21:54:24.378364",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-18T21:54:47.819698",
+      "intent": "farewell",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:03.860502",
+      "intent": "weather_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:16.987345",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:30.602625",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:43.619224",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:48.883000",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:54.402052",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:55:58.980560",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:56:10.138254",
+      "intent": "calculation",
+      "confidence": 0.99,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:57:21.564121",
+      "intent": "how_are_you",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-18T21:57:48.322778",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-18T21:58:22.169793",
+      "intent": "name_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:02:41.902409",
+      "intent": "time_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:20:09.673779",
+      "intent": "how_are_you",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:20:30.048327",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:21:08.387349",
+      "intent": "news_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:21:26.297954",
+      "intent": "joke_request",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:32:12.193286",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:32:34.250751",
+      "intent": "how_are_you",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:33:17.684280",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T01:33:48.181877",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T01:35:33.838353",
+      "intent": "time_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:35:54.986762",
+      "intent": "weather_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:36:18.802819",
+      "intent": "name_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:45:27.134272",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:45:53.806385",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T01:46:32.894408",
+      "intent": "calculation",
+      "confidence": 0.99,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:46:54.990444",
+      "intent": "calculation",
+      "confidence": 0.99,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:47:25.282415",
+      "intent": "calculation",
+      "confidence": 0.99,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:51:35.235250",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T01:51:55.286244",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T01:52:19.726849",
+      "intent": "weather_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T02:04:49.677361",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T02:09:10.892171",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T02:09:50.291076",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T05:02:23.720659",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T05:03:14.352931",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T05:22:24.478071",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T05:29:11.157792",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T05:29:32.334577",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T05:29:51.835725",
+      "intent": "time_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T05:50:40.108700",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T06:10:14.235578",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:10:18.068820",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:10:31.765763",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:11:48.268799",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:14:37.620553",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T06:27:11.934654",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:27:37.122858",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T06:41:06.113421",
+      "intent": "farewell",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:41:31.616511",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T06:42:03.999256",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T06:42:36.102865",
+      "intent": "greeting",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:42:50.255672",
+      "intent": "weather_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:43:16.623930",
+      "intent": "farewell",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T06:43:44.907684",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    },
+    {
+      "ts": "2025-08-19T07:46:42.550251",
+      "intent": "time_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T07:46:55.491225",
+      "intent": "weather_inquiry",
+      "confidence": 0.9,
+      "successful": true
+    },
+    {
+      "ts": "2025-08-19T07:48:09.314376",
+      "intent": "unknown",
+      "confidence": 0.5,
+      "successful": false
+    }
+  ],
+  "updated_at": "2025-08-19T12:45:39.478418",
+  "_emoji_ema": 0.23319999999999969,
+  "_emoji_alpha": 0.12,
+  "_last_proactive_change": "2025-08-19T07:46:42.550251",
+  "_proactive_cooldown_sec": 300,
+  "_max_history": 200,
+  "_max_interactions": 500
+}

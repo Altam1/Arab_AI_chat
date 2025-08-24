@@ -1,0 +1,705 @@
+2025-08-19 14:10:45,983 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 14:10:45,983 - INFO - assistant - Graceful exit triggered
+2025-08-19 15:51:11,526 - INFO - Received signal 2, exiting...
+2025-08-19 15:51:11,526 - INFO - Graceful exit
+2025-08-19 15:51:22,662 - INFO - Received signal 2, exiting...
+2025-08-19 15:51:22,662 - INFO - Graceful exit
+2025-08-19 15:53:16,007 - INFO - Received signal 2, exiting...
+2025-08-19 15:53:16,007 - INFO - Graceful exit
+2025-08-19 15:57:13,727 - INFO - Received signal 2, exiting...
+2025-08-19 15:57:13,727 - INFO - Graceful exit
+2025-08-19 15:58:44,143 - INFO - Received signal 2, exiting...
+2025-08-19 15:58:44,143 - INFO - Graceful exit
+2025-08-19 16:01:36,984 - INFO - Received signal 2, exiting...
+2025-08-19 16:01:36,984 - INFO - Graceful exit
+2025-08-19 16:10:32,240 - INFO - Received signal 2, exiting...
+2025-08-19 16:10:32,240 - INFO - Graceful exit
+2025-08-19 16:13:48,593 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 16:13:48,593 - INFO - assistant - Graceful exit triggered
+2025-08-19 16:41:53,002 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='mawdoo3.com', port=443): Max retries exceeded with url: /%D8%A3%D8%AC%D9%85%D9%84_%D9%86%D9%83%D8%AA_%D9%85%D8%B6%D8%AD%D9%83%D8%A9 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='mawdoo3.com', port=443): Max retries exceeded with url: /%D8%A3%D8%AC%D9%85%D9%84_%D9%86%D9%83%D8%AA_%D9%85%D8%B6%D8%AD%D9%83%D8%A9 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 16:42:31,083 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /search?q=%D9%86%D9%83%D8%AA+%D9%85%D8%B6%D8%AD%D9%83%D8%A9&sca_esv=4a7abaa8c9d72b6e&sxsrf=AE3TifOImA-7fiwhh_eELaaVvToLZl01nA%3A1755590740734&source=hp&ei=VDCkaOPbKrygseMP56yj6Q8&iflsig=AOw8s4IAAAAAaKQ-ZJrJqUA5s9FIqW4kH2T0JA-oGtYS&oq=%D9%86%D9%83%D9%86&gs_lp=Egdnd3Mtd2l6IgbZhtmD2YYqAggCMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKSOykAVDbG1jBkwFwCHgAkAEBmAGiBKABxQ6qAQkwLjUuNC0xLjG4AQHIAQD4AQGYAg-gAv0OqAIKwgIKECMY8AUYJxjqAsICBxAjGCcY6gLCAgUQABiABMICBRAuGIAEwgILEAAYgAQYsQMYgwHCAhAQIxjwBRiABBgnGMkCGIoFwgIKECMY8AUYJxjJAsICBBAAGAPCAg4QLhiABBixAxiDARiKBZgDDfEF9qxAyRrDCqOSBwc4LjUuNC0yoAeLMrIHBzAuNS40LTK4B98OwgcIMC4xMy4wLjLIBzE&sclient=gws-wiz (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /search?q=%D9%86%D9%83%D8%AA+%D9%85%D8%B6%D8%AD%D9%83%D8%A9&sca_esv=4a7abaa8c9d72b6e&sxsrf=AE3TifOImA-7fiwhh_eELaaVvToLZl01nA%3A1755590740734&source=hp&ei=VDCkaOPbKrygseMP56yj6Q8&iflsig=AOw8s4IAAAAAaKQ-ZJrJqUA5s9FIqW4kH2T0JA-oGtYS&oq=%D9%86%D9%83%D9%86&gs_lp=Egdnd3Mtd2l6IgbZhtmD2YYqAggCMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKSOykAVDbG1jBkwFwCHgAkAEBmAGiBKABxQ6qAQkwLjUuNC0xLjG4AQHIAQD4AQGYAg-gAv0OqAIKwgIKECMY8AUYJxjqAsICBxAjGCcY6gLCAgUQABiABMICBRAuGIAEwgILEAAYgAQYsQMYgwHCAhAQIxjwBRiABBgnGMkCGIoFwgIKECMY8AUYJxjJAsICBBAAGAPCAg4QLhiABBixAxiDARiKBZgDDfEF9qxAyRrDCqOSBwc4LjUuNC0yoAeLMrIHBzAuNS40LTK4B98OwgcIMC4xMy4wLjLIBzE&sclient=gws-wiz (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 16:43:15,943 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /search?q=%D9%86%D9%83%D8%AA+%D9%85%D8%B6%D8%AD%D9%83%D8%A9&sca_esv=4a7abaa8c9d72b6e&sxsrf=AE3TifOImA-7fiwhh_eELaaVvToLZl01nA%3A1755590740734&source=hp&ei=VDCkaOPbKrygseMP56yj6Q8&iflsig=AOw8s4IAAAAAaKQ-ZJrJqUA5s9FIqW4kH2T0JA-oGtYS&oq=%D9%86%D9%83%D9%86&gs_lp=Egdnd3Mtd2l6IgbZhtmD2YYqAggCMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKSOykAVDbG1jBkwFwCHgAkAEBmAGiBKABxQ6qAQkwLjUuNC0xLjG4AQHIAQD4AQGYAg-gAv0OqAIKwgIKECMY8AUYJxjqAsICBxAjGCcY6gLCAgUQABiABMICBRAuGIAEwgILEAAYgAQYsQMYgwHCAhAQIxjwBRiABBgnGMkCGIoFwgIKECMY8AUYJxjJAsICBBAAGAPCAg4QLhiABBixAxiDARiKBZgDDfEF9qxAyRrDCqOSBwc4LjUuNC0yoAeLMrIHBzAuNS40LTK4B98OwgcIMC4xMy4wLjLIBzE&sclient=gws-wiz (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /search?q=%D9%86%D9%83%D8%AA+%D9%85%D8%B6%D8%AD%D9%83%D8%A9&sca_esv=4a7abaa8c9d72b6e&sxsrf=AE3TifOImA-7fiwhh_eELaaVvToLZl01nA%3A1755590740734&source=hp&ei=VDCkaOPbKrygseMP56yj6Q8&iflsig=AOw8s4IAAAAAaKQ-ZJrJqUA5s9FIqW4kH2T0JA-oGtYS&oq=%D9%86%D9%83%D9%86&gs_lp=Egdnd3Mtd2l6IgbZhtmD2YYqAggCMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKMgcQABiABBgKSOykAVDbG1jBkwFwCHgAkAEBmAGiBKABxQ6qAQkwLjUuNC0xLjG4AQHIAQD4AQGYAg-gAv0OqAIKwgIKECMY8AUYJxjqAsICBxAjGCcY6gLCAgUQABiABMICBRAuGIAEwgILEAAYgAQYsQMYgwHCAhAQIxjwBRiABBgnGMkCGIoFwgIKECMY8AUYJxjJAsICBBAAGAPCAg4QLhiABBixAxiDARiKBZgDDfEF9qxAyRrDCqOSBwc4LjUuNC0yoAeLMrIHBzAuNS40LTK4B98OwgcIMC4xMy4wLjLIBzE&sclient=gws-wiz (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 16:44:24,803 - ERROR - assistant - fetch_online failed
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 15, in fetch_paragraphs
+    resp.raise_for_status()
+  File "D:\tools\python37\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 406 Client Error: Not Acceptable for url: https://xn--mgbuc2d9ao.com/%D9%86%D9%83%D8%AA-%D9%85%D8%B6%D8%AD%D9%83%D8%A9-%D8%AC%D8%AF%D8%A7/
+2025-08-19 16:54:28,829 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 16:54:28,829 - INFO - assistant - Graceful exit triggered
+2025-08-19 17:20:34,758 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 17:20:34,758 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:03:45,381 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='chatgpt.com', port=443): Max retries exceeded with url: /c/68a41014-3ecc-8330-b827-e70c6b2649da (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='chatgpt.com', port=443): Max retries exceeded with url: /c/68a41014-3ecc-8330-b827-e70c6b2649da (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:05:25,274 - ERROR - assistant - fetch_online failed
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "D:\tools\python37\Lib\site-packages\urllib3\connection.py", line 790, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connection.py", line 969, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\ssl_.py", line 480, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\ssl_.py", line 524, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\ssl.py", line 1041, in _create
+    self.do_handshake()
+  File "D:\tools\python37\Lib\ssl.py", line 1319, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:983: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 474, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='tieba.baidu.com', port=443): Read timed out. (read timeout=10)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 713, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='tieba.baidu.com', port=443): Read timed out. (read timeout=10)
+2025-08-19 18:18:21,445 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:18:21,445 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:38:27,995 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:38:27,995 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:40:49,093 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.aljazeera.net', port=443): Max retries exceeded with url: /news/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.aljazeera.net', port=443): Max retries exceeded with url: /news/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:41:23,018 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:41:49,265 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.alarabiya.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.alarabiya.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:42:45,129 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:42:45,129 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:44:48,017 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBC (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBC (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:45:33,247 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBC%20Arabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBC%20Arabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:45:47,219 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBCArabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /arabic/articles/BBCArabic (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:46:09,309 - ERROR - assistant - fetch_online failed
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 575, in request
+    prep = self.prepare_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 484, in prepare_request
+    p.prepare(
+  File "D:\tools\python37\Lib\site-packages\requests\models.py", line 367, in prepare
+    self.prepare_url(url, params)
+  File "D:\tools\python37\Lib\site-packages\requests\models.py", line 438, in prepare_url
+    raise MissingSchema(
+requests.exceptions.MissingSchema: Invalid URL 'www.bbc.com': No scheme supplied. Perhaps you meant https://www.bbc.com?
+2025-08-19 18:46:33,259 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 222, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 18:47:04,665 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:47:04,665 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:48:39,989 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:48:39,989 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:51:25,158 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:51:25,158 - INFO - assistant - Graceful exit triggered
+2025-08-19 18:56:44,384 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 18:56:44,384 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:01:57,577 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:01:57,577 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:08:56,297 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:08:56,297 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:11:33,876 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:11:33,876 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:29:12,379 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:29:12,379 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:31:36,833 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:31:36,833 - INFO - assistant - Graceful exit triggered
+2025-08-19 19:33:47,066 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 19:33:47,066 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:25:10,663 - ERROR - assistant - Profile setup failed
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 302, in main
+    ensure_profile_interactive(prompt_input)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 298, in ensure_profile_interactive
+    save_profile(profile, backup=False)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 182, in save_profile
+    p["updated_at"] = _now_iso()
+                      ^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 53, in _now_iso
+    return datetime.now(timezone.utc).isoformat()
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2025-08-19 20:26:39,773 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 20:26:39,773 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:28:47,994 - ERROR - assistant - Profile setup failed
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 302, in main
+    ensure_profile_interactive(prompt_input)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 301, in ensure_profile_interactive
+    save_profile(profile, backup=False)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 185, in save_profile
+    p["updated_at"] = _now_iso()
+                      ^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 56, in _now_iso
+    return datetime.now(timezone.utc).isoformat()
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2025-08-19 20:29:00,717 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 20:29:00,718 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:29:47,918 - ERROR - assistant - Profile setup failed
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 302, in main
+    ensure_profile_interactive(prompt_input)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 301, in ensure_profile_interactive
+    save_profile(profile, backup=False)
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 185, in save_profile
+    p["updated_at"] = _now_iso()
+                      ^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\profile_manager.py", line 56, in _now_iso
+    return datetime.now(timezone.utc).isoformat()
+           ^^^^^^^^^^^^
+AttributeError: module 'datetime' has no attribute 'now'
+2025-08-19 20:29:53,546 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 20:29:53,546 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:32:25,877 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 20:32:25,877 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:51:45,762 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 20:51:45,763 - INFO - assistant - Graceful exit triggered
+2025-08-19 20:53:52,499 - ERROR - assistant - fetch_online failed
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.aljazeera.net', port=443): Max retries exceeded with url: /news/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\PythonProject\ArabicAI\main.py", line 224, in interactive_loop
+    texts = fetch_paragraphs(url)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\PythonProject\ArabicAI\online_learning\online_fetcher.py", line 14, in fetch_paragraphs
+    resp = requests.get(url, timeout=timeout, headers={"User-Agent": "Mozilla/5.0"})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tools\python37\Lib\site-packages\requests\adapters.py", line 698, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.aljazeera.net', port=443): Max retries exceeded with url: /news/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2025-08-19 21:12:10,591 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 21:12:10,591 - INFO - assistant - Graceful exit triggered
+2025-08-19 21:25:08,830 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 21:25:08,830 - INFO - assistant - Graceful exit triggered
+2025-08-19 21:26:43,843 - INFO - assistant - Received signal 2, exiting...
+2025-08-19 21:26:43,843 - INFO - assistant - Graceful exit triggered

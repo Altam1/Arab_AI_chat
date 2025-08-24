@@ -1,0 +1,18 @@
+                 precision    recall  f1-score   support
+
+    calculation     1.0000    0.3333    0.5000         3
+       farewell     0.0000    0.0000    0.0000         1
+       greeting     1.0000    0.7500    0.8571         4
+    how_are_you     1.0000    1.0000    1.0000         1
+   joke_request     1.0000    1.0000    1.0000         2
+   name_inquiry     1.0000    1.0000    1.0000         1
+restart_service     1.0000    1.0000    1.0000         1
+   set_timezone     0.0000    0.0000    0.0000         0
+  start_service     1.0000    1.0000    1.0000         1
+   time_inquiry     0.6667    1.0000    0.8000         2
+        unknown     0.6923    0.7500    0.7200        12
+weather_inquiry     0.6667    1.0000    0.8000         2
+
+       accuracy                         0.7667        30
+      macro avg     0.7521    0.7361    0.7231        30
+   weighted avg     0.7991    0.7667    0.7590        30

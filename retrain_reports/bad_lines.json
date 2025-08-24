@@ -1,0 +1,207 @@
+[
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"ts\": \"2025-08-18T20:33:20.256294\", \"user_text\": \"\", \"bot_text\": \"أعتذر، لم أفهم سؤالك بالكامل. هل يمكنك إعادة صياغته؟\", \"intent\": \"unknown\", \"confidence\": 0.5, \"entities\": {}, \"context_snapshot\": [{",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T08:36:47.752945\", \"text\": \"list commands\", \"intent\": \"list commands\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:03:10.806679\", \"text\": \"نكت مضحكة\", \"intent\": \"نعم\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:09:32.765774\", \"text\": \"اليوم حر او برد\", \"intent\": \"weather_inquiry\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:28:42.038344\", \"text\": \"أنشئ مستخدم جديد\", \"intent\": \"create_user\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:29:26.133244\", \"text\": \"بكرة في مطر؟\", \"intent\": \"weather_inquiry\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:29:47.426257\", \"text\": \"أعطني حالة النظام الآن\", \"intent\": \"system_status\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:30:05.402311\", \"text\": \"هل الخادم شغال؟\", \"intent\": \"server_status\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:33:32.395118\", \"text\": \"CPU يستخدم قد إيه؟\", \"intent\": \"cpu_usage\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:34:10.193253\", \"text\": \"الذاكرة المتبقية كم؟\", \"intent\": \"memory_usage\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:34:35.565461\", \"text\": \"مساحة القرص المتاحة؟\", \"intent\": \"disk_space\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:34:59.596032\", \"text\": \"هل في عمليات متوقفة؟\", \"intent\": \"process_list\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:36:15.298121\", \"text\": \"اعد تشغيل الخدمة nginx\", \"intent\": \"restart_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:36:50.251421\", \"text\": \"شغّل الخدمة mysql\", \"intent\": \"start_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:37:36.425245\", \"text\": \"وقف الخدمة apache\", \"intent\": \"stop_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:38:02.044113\", \"text\": \"اعد تشغيل الخدمة nginx\", \"intent\": \"restart_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:38:25.353299\", \"text\": \"شغّل الخدمة mysql\", \"intent\": \"start_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:38:41.385593\", \"text\": \"وقف الخدمة apache\", \"intent\": \"stop_service\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:38:55.354323\", \"text\": \"هل في تحديثات للنظام؟\", \"intent\": \"update_system\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:39:12.683929\", \"text\": \"نفّذ نسخ احتياطي الآن\", \"intent\": \"backup\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:39:35.377105\", \"text\": \"استعد من النسخة الاحتياطية\", \"intent\": \"restore\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:40:37.210697\", \"text\": \"تحقق من سجلات الأخطاء\", \"intent\": \"logs_view\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:41:09.204841\", \"text\": \"طهر الكاش\", \"intent\": \"clear_cache\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:42:04.843131\", \"text\": \"اضبط المنطقة الزمنية\", \"intent\": \"set_timezone\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:42:42.105189\", \"text\": \"اضبط المنطقة الزمنية\", \"intent\": \"set_timezone\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:43:01.027163\", \"text\": \"فعّل وضع التصحيح (debug)\", \"intent\": \"set_debug_mode\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:43:14.512159\", \"text\": \"عطّل وضع التصحيح\", \"intent\": \"disable_debug\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:43:29.046484\", \"text\": \"حدث حزم النظام\", \"intent\": \"install_updates\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:43:52.715483\", \"text\": \"ثبت حزمة package_name\", \"intent\": \"install_package\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:44:06.972206\", \"text\": \"احذف حزمة package_name\", \"intent\": \"uninstall_package\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:44:19.962417\", \"text\": \"ما حالة قاعدة البيانات؟\", \"intent\": \"db_status\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:44:37.642666\", \"text\": \"اعمل نسخة احتياطية لقاعدة البيانات\", \"intent\": \"db_backup\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:44:53.547315\", \"text\": \"استرجع قاعدة البيانات\", \"intent\": \"db_restore\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:45:10.227451\", \"text\": \"حالة الكاش؟\", \"intent\": \"cache_status\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:45:28.954635\", \"text\": \"متوسط الحمل (load average) الآن\", \"intent\": \"load_average\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:45:56.145628\", \"text\": \"وقت التشغيل (uptime)\", \"intent\": \"uptime\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:46:14.338509\", \"text\": \"حالات الخدمات كلها\", \"intent\": \"services_status\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:52:46.185518\", \"text\": \"وين فلسطين؟\", \"intent\": \"geography_question\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:53:00.920695\", \"text\": \"وين فلسطين\", \"intent\": \"geography_question\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T09:54:18.927211\", \"text\": \"متى رمضان؟\", \"intent\": \"date_inquiry\"}}",
+    "error": "missing text/intent"
+  },
+  {
+    "src": "conversations.jsonl",
+    "line": "{\"manual_label\": {\"ts\": \"2025-08-19T10:38:02.993394\", \"text\": \"بكرة في مطر؟\", \"intent\": \"weather_inquiry\"}}",
+    "error": "missing text/intent"
+  }
+]

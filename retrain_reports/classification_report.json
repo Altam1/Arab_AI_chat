@@ -1,0 +1,87 @@
+{
+  "calculation": {
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "f1-score": 0.5,
+    "support": 3.0
+  },
+  "farewell": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1.0
+  },
+  "greeting": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1-score": 0.8571428571428571,
+    "support": 4.0
+  },
+  "how_are_you": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "joke_request": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 2.0
+  },
+  "name_inquiry": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "restart_service": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "set_timezone": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 0.0
+  },
+  "start_service": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "time_inquiry": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1-score": 0.8,
+    "support": 2.0
+  },
+  "unknown": {
+    "precision": 0.6923076923076923,
+    "recall": 0.75,
+    "f1-score": 0.72,
+    "support": 12.0
+  },
+  "weather_inquiry": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1-score": 0.8,
+    "support": 2.0
+  },
+  "accuracy": 0.7666666666666667,
+  "macro avg": {
+    "precision": 0.7521367521367521,
+    "recall": 0.7361111111111112,
+    "f1-score": 0.7230952380952381,
+    "support": 30.0
+  },
+  "weighted avg": {
+    "precision": 0.7991452991452992,
+    "recall": 0.7666666666666667,
+    "f1-score": 0.758952380952381,
+    "support": 30.0
+  }
+}
